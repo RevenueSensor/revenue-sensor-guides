@@ -1,0 +1,3 @@
+month,app,country,payout_usd,ad_spend_usd,profit_usd,roas,installs_from_ads,decision,notes
+2026-11,Example App,US,6000,4000,2000,1.50,1600,keep,Example row with invented numbers. Delete it before use.
+2026-11,Example App,BR,500,1100,-600,0.45,2200,check last 3 months,Example row with invented numbers. Delete it before use.
